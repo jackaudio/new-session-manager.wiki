@@ -4,8 +4,9 @@ Welcome to the new-session-manager wiki! Things are in progress here.. expect ch
 
 # Related software
 * https://laborejo.org/argodejo - music production session manager, alternative GUI
-* https://github.com/Houston4444/RaySession - alternative nsmd
-* https://github.com/kmatheussen/radium - modular tracker/DAW, alternative nsmd and GUI
+* https://github.com/Houston4444/RaySession - Re-implementation of the server and GUI. RaySessions can't be loaded by NSM.
+* https://git.laborejo.org/lss/pynsm - Single file Python helper library to develop programs with NSM support
+
 
 # Application support
 The following applications support the NSM protocol in their current releases:
@@ -21,8 +22,9 @@ The following applications support the NSM protocol in their current releases:
 * [QTractor](http://qtractor.sourceforge.net/) - DAW
 * [jack_mixer](https://github.com/jack-mixer/jack_mixer) - GTK+ JACK audio mixer app with look similar to its hardware counterpart.
 * [QMidiArp](http://qmidiarp.sourceforge.net/)
-* [Patroneo](https://www.laborejo.org/software.html) - Easy Pattern Sequencer
-* [Fluajho](https://www.laborejo.org/software.html) - SF2 Sample Player
+* [Patroneo](https://www.laborejo.org/patroneo) - Easy Pattern Sequencer
+* [Fluajho](https://www.laborejo.org/fluajho) - SF2 Sample Player
+* [Vico](https://www.laborejo.org/vico) -  minimalistic Midi sequencer that is intended to be used in parallel with other software.
 * [ZynAddSubFX](http://zynaddsubfx.sf.net/) - Fully featured synthesizer capable of making a countless number of instruments.
 * [amsynth](http://amsynth.github.io/) - Analog Modelling Synthesizer, easy-to-use with classic subtractive topology.
 * [SynthV1](http://synthv1.sourceforge.net/synthv1-index.html) - An old-school polyphonic synthesizer.
@@ -33,9 +35,10 @@ The following applications support the NSM protocol in their current releases:
 * [Shuriken](https://rock-hopper.github.io/shuriken) - Beat Slicer
 * [Hydrogen](http://www.hydrogen-music.org/) - drum machine
 * [Luppp](http://openavproductions.com/luppp) - by OpenAV
+* [Radium](https://github.com/kmatheussen/radium) - modular tracker/DAW
 * [Radium Compressor](https://github.com/kmatheussen/radium_compressor) - An audio compressor with accurate compression metering.
 * [MFP](https://github.com/bgribble/mfp) - Music For Programmers, a graphical patching language 
-* [pynsm2](https://github.com/diovudau/pynsm2) - includes a pyQt example client
+* [pynsm](https://git.laborejo.org/lss/pynsm) - includes example clients to develop Python/NSM applications
 
 # Sessions
 * https://github.com/diegodorado/nsm-sessions
