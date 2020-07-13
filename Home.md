@@ -2,13 +2,18 @@ Welcome to the new-session-manager wiki! Things are in progress here.. expect ch
 
 * https://linuxaudio.github.io/new-session-manager
 
-# Related software
+# Core Documentation
+**API and Rules: how to add NSM support to your own application**
+* https://linuxaudio.github.io/new-session-manager/api/index.html  
+
+
+# Related Software and Libraries
 * https://laborejo.org/argodejo - music production session manager, alternative GUI
 * https://github.com/Houston4444/RaySession - Re-implementation of the server and GUI. RaySessions can't be loaded by NSM.
 * https://git.laborejo.org/lss/pynsm - Single file Python helper library to develop programs with NSM support
 
 
-# Application support
+# Application Support
 The following applications support the NSM protocol in their current releases:
 
 * [JACKPatch](http://non.tuxfamily.org/wiki/JACKPatch) - remembers connections
@@ -40,6 +45,6 @@ The following applications support the NSM protocol in their current releases:
 * [MFP](https://github.com/bgribble/mfp) - Music For Programmers, a graphical patching language 
 * [pynsm](https://git.laborejo.org/lss/pynsm) - includes example clients to develop Python/NSM applications
 
-# Sessions
+# Real-World and Example Sessions
 * https://github.com/diegodorado/nsm-sessions
 * https://github.com/mxmilkiib/carla-lv2-jack-nsm
