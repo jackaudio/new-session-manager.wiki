@@ -8,9 +8,34 @@ Welcome to the new-session-manager wiki! Things are in progress here.. expect ch
 * https://github.com/kmatheussen/radium - modular tracker/DAW, alternative nsmd and GUI
 
 # Application support
-* http://non.tuxfamily.org/wiki/ApplicationsSupportingNsm
-* https://github.com/kmatheussen/radium_compressor
-* https://github.com/jack-mixer/jack_mixer
+The following applications support the NSM protocol in their current releases:
+
+* [JACKPatch](http://non.tuxfamily.org/wiki/JACKPatch) - remembers connections
+* [nsm-proxy](http://non.tuxfamily.org/wiki/nsm-proxy) - allows adding commands with arguments
+* [Non Timeline](http://non.tuxfamily.org/wiki/Non%20Timeline)
+* [Non Mixer](http://non-mixer.tuxfamily.org/) - see also the [LV2 fork](https://github.com/falkTX/non)
+* [Non Sequencer](http://non-sequencer.tuxfamily.org/)
+* [Carla](https://github.com/falkTX/Carla) - plugin host, Rack and Patchbay views
+* [Synthpod](https://open-music-kontrollers.ch/lv2/synthpod/) - LV2 host, graphical and Lua
+* [Ardour](https://ardour.org/) - DAW
+* [QTractor](http://qtractor.sourceforge.net/) - DAW
+* [jack_mixer](https://github.com/jack-mixer/jack_mixer) - GTK+ JACK audio mixer app with look similar to its hardware counterpart.
+* [Patroneo](https://www.laborejo.org/software.html) - Easy Pattern Sequencer
+* [Fluajho](https://www.laborejo.org/software.html) - SF2 Sample Player
+* [ZynAddSubFX](http://zynaddsubfx.sf.net/) - Fully featured synthesizer capable of making a countless number of instruments.
+* [amsynth](http://amsynth.github.io/) - Analog Modelling Synthesizer, easy-to-use with classic subtractive topology.
+* [SynthV1](http://synthv1.sourceforge.net/synthv1-index.html) - An old-school polyphonic synthesizer.
+* [SamplV1](http://samplv1.sourceforge.net/samplv1-index.html) - An old-school polyphonic sampler.
+* [DrumkV1](http://drumkv1.sourceforge.net/drumkv1-index.html) - An old-school drum-kit sampler.
+* [adljack](https://github.com/jpcima/adljack) - OPL3/OPN2 synthesizer
+* [Petri-Foo](http://petri-foo.sf.net/) - sampler
+* [Shuriken](https://rock-hopper.github.io/shuriken) - Beat Slicer
+* [Hydrogen](http://www.hydrogen-music.org/) - drum machine
+* [Luppp](http://openavproductions.com/luppp) - by OpenAV
+* [QMidiArp](http://qmidiarp.sourceforge.net/)
+* [Radium Compressor](https://github.com/kmatheussen/radium_compressor) - An audio compressor with accurate compression metering.
+* [MFP](https://github.com/bgribble/mfp) - Music For Programmers, a graphical patching language 
+* [pynsm2](https://github.com/diovudau/pynsm2) - includes a pyQt example client
 
 # Sessions
 * https://github.com/diegodorado/nsm-sessions
