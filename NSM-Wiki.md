@@ -10,6 +10,7 @@ Welcome to the new-session-manager wiki! Things are in progress here.. expect ch
 # Application support
 * http://non.tuxfamily.org/wiki/ApplicationsSupportingNsm
 * https://github.com/kmatheussen/radium_compressor
+* https://github.com/jack-mixer/jack_mixer
 
 # Sessions
 * https://github.com/diegodorado/nsm-sessions
