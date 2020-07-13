@@ -20,6 +20,7 @@ The following applications support the NSM protocol in their current releases:
 * [Ardour](https://ardour.org/) - DAW
 * [QTractor](http://qtractor.sourceforge.net/) - DAW
 * [jack_mixer](https://github.com/jack-mixer/jack_mixer) - GTK+ JACK audio mixer app with look similar to its hardware counterpart.
+* [QMidiArp](http://qmidiarp.sourceforge.net/)
 * [Patroneo](https://www.laborejo.org/software.html) - Easy Pattern Sequencer
 * [Fluajho](https://www.laborejo.org/software.html) - SF2 Sample Player
 * [ZynAddSubFX](http://zynaddsubfx.sf.net/) - Fully featured synthesizer capable of making a countless number of instruments.
@@ -32,7 +33,6 @@ The following applications support the NSM protocol in their current releases:
 * [Shuriken](https://rock-hopper.github.io/shuriken) - Beat Slicer
 * [Hydrogen](http://www.hydrogen-music.org/) - drum machine
 * [Luppp](http://openavproductions.com/luppp) - by OpenAV
-* [QMidiArp](http://qmidiarp.sourceforge.net/)
 * [Radium Compressor](https://github.com/kmatheussen/radium_compressor) - An audio compressor with accurate compression metering.
 * [MFP](https://github.com/bgribble/mfp) - Music For Programmers, a graphical patching language 
 * [pynsm2](https://github.com/diovudau/pynsm2) - includes a pyQt example client
