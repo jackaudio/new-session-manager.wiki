@@ -43,6 +43,7 @@ The following applications support the NSM protocol in their current releases:
 * [Radium](https://github.com/kmatheussen/radium) - modular tracker/DAW
 * [Radium Compressor](https://github.com/kmatheussen/radium_compressor) - An audio compressor with accurate compression metering.
 * [MFP](https://github.com/bgribble/mfp) - Music For Programmers, a graphical patching language 
+* [Mama](https://github.com/brummer10/Mamba/) - Virtual Midi keyboard for Jack Audio Connection Kit
 * [pynsm](https://git.laborejo.org/lss/pynsm) - includes example clients to develop Python/NSM applications
 
 # Real-World and Example Sessions
