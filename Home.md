@@ -8,9 +8,10 @@ Welcome to the new-session-manager wiki! Things are in progress here.. expect ch
 
 
 # Related Software and Libraries
-* https://laborejo.org/argodejo - music production session manager, alternative GUI
-* https://github.com/Houston4444/RaySession - Re-implementation of the server and GUI. RaySessions can't be loaded by NSM.
+* https://laborejo.org/argodejo - music production session manager, alternative GUI to NSM-Legacy-GUI
+* https://github.com/linuxaudio/new-session-manager/blob/master/src/nsm.h - Single C header file to help developing programs with NSM support
 * https://git.laborejo.org/lss/pynsm - Single file Python helper library to develop programs with NSM support
+* https://github.com/Houston4444/RaySession - Re-implementation of the server and GUI. RaySessions can't be loaded by NSM.
 
 
 # Application Support
