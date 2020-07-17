@@ -46,6 +46,7 @@ The following applications support the NSM protocol in their current releases:
 * [MFP](https://github.com/bgribble/mfp) - Music For Programmers, a graphical patching language 
 * [Mamba](https://github.com/brummer10/Mamba/) - Virtual Midi keyboard for Jack Audio Connection Kit
 * [pynsm](https://git.laborejo.org/lss/pynsm) - includes example clients to develop Python/NSM applications
+* [Guitarix](https://github.com/brummer10/guitarix) - A virtual guitar amplifier
 
 # Real-World and Example Sessions
 * https://github.com/diegodorado/nsm-sessions
