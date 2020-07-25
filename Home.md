@@ -20,14 +20,14 @@ The following applications support the NSM protocol in their current releases:
 * [JACKPatch](http://non.tuxfamily.org/wiki/JACKPatch) - remembers connections
 * [nsm-proxy](http://non.tuxfamily.org/wiki/nsm-proxy) - allows adding commands with arguments
 * [Non Timeline](http://non.tuxfamily.org/wiki/Non%20Timeline)
-* [Non Mixer](http://non-mixer.tuxfamily.org/) - see also the [LV2 fork](https://github.com/falkTX/non)
-* [Non Sequencer](http://non-sequencer.tuxfamily.org/)
+* [Non Mixer](http://non-mixer.tuxfamily.org/) - powerful, reliable and fast modular mixer for JACK, see also the [LV2 fork](https://github.com/falkTX/non)
+* [Non Sequencer](http://non-sequencer.tuxfamily.org/) - powerful, lightweight, real-time, pattern-based MIDI sequencer for Linux
 * [Carla](https://github.com/falkTX/Carla) - plugin host, Rack and Patchbay views
 * [Synthpod](https://open-music-kontrollers.ch/lv2/synthpod/) - LV2 host, graphical and Lua
-* [Ardour](https://ardour.org/) - DAW
-* [QTractor](http://qtractor.sourceforge.net/) - DAW
+* [Ardour](https://ardour.org/) - hard disk recorder and digital audio workstation
+* [QTractor](http://qtractor.sourceforge.net/) - an Audio/MIDI multi-track sequencer application written in C++ with the Qt framework
 * [jack_mixer](https://github.com/jack-mixer/jack_mixer) - GTK+ JACK audio mixer app with look similar to its hardware counterpart.
-* [QMidiArp](http://qmidiarp.sourceforge.net/)
+* [QMidiArp](http://qmidiarp.sourceforge.net/) - advanced MIDI arpeggiator, programmable step sequencer and LFO for Linux
 * [Patroneo](https://www.laborejo.org/patroneo) - Easy Pattern Sequencer
 * [Fluajho](https://www.laborejo.org/fluajho) - SF2 Sample Player
 * [Vico](https://www.laborejo.org/vico) -  minimalistic Midi sequencer that is intended to be used in parallel with other software.
@@ -37,9 +37,9 @@ The following applications support the NSM protocol in their current releases:
 * [SamplV1](http://samplv1.sourceforge.net/samplv1-index.html) - An old-school polyphonic sampler.
 * [DrumkV1](http://drumkv1.sourceforge.net/drumkv1-index.html) - An old-school drum-kit sampler.
 * [adljack](https://github.com/jpcima/adljack) - OPL3/OPN2 synthesizer
-* [Petri-Foo](http://petri-foo.sf.net/) - sampler
-* [Shuriken](https://rock-hopper.github.io/shuriken) - Beat Slicer
-* [Hydrogen](http://www.hydrogen-music.org/) - drum machine
+* [Petri-Foo](http://petri-foo.sf.net/) - fork of the Specimen sampler project
+* [Shuriken](https://rock-hopper.github.io/shuriken) - beat slicer harnessing aubio's onset detection Rubber Band's time stretching
+* [Hydrogen](http://www.hydrogen-music.org/) - *[partial support](https://github.com/hydrogen-music/hydrogen/pull/792)* - drum machine
 * [Luppp](http://openavproductions.com/luppp) - by OpenAV
 * [Radium](https://github.com/kmatheussen/radium) - modular tracker/DAW
 * [Radium Compressor](https://github.com/kmatheussen/radium_compressor) - An audio compressor with accurate compression metering.
