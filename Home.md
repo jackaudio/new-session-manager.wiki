@@ -4,14 +4,14 @@ Welcome to the new-session-manager wiki! Things are in progress here.. expect ch
 
 # Core Documentation
 **API and Rules: how to add NSM support to your own application**
-* https://linuxaudio.github.io/new-session-manager/api/index.html  
+* https://linuxaudio.github.io/new-session-manager/api
 
 
 # Related Software and Libraries
-* https://laborejo.org/agordejo - music production session manager, alternative GUI to NSM-Legacy-GUI
+* https://laborejo.org/agordejo - Music production session manager, alternative GUI to the NSM-Legacy-GUI
 * https://github.com/linuxaudio/new-session-manager/blob/master/src/nsm.h - Single C header file to help developing programs with NSM support
 * https://git.laborejo.org/lss/pynsm - Single file Python helper library to develop programs with NSM support
-* https://github.com/Houston4444/RaySession - Re-implementation of the server and GUI. RaySessions can't be loaded by NSM.
+* https://github.com/Houston4444/RaySession - Re-implementation of the server and GUI. RaySessions cannot be loaded by NSM.
 
 
 # Application Support
@@ -47,6 +47,11 @@ The following applications support the NSM protocol in their current releases:
 * [Mamba](https://github.com/brummer10/Mamba/) - Virtual Midi keyboard for Jack Audio Connection Kit
 * [Guitarix](https://github.com/brummer10/guitarix) - A virtual guitar amplifier
 * [pynsm](https://git.laborejo.org/lss/pynsm) - includes example clients to develop Python/NSM applications
+
+
+# Related
+* [Sonoj 2019: JACK/NSM Applications in Carla and Carla as Wine plugin](https://www.youtube.com/watch?v=R-NjEVfnwkM) - video of falkTX talk
+
 
 # Real-World and Example Sessions
 * https://github.com/diegodorado/nsm-sessions
