@@ -26,6 +26,7 @@ The following applications support the NSM protocol in their current releases:
 * [Synthpod](https://open-music-kontrollers.ch/lv2/synthpod/) - LV2 host, graphical and Lua
 * [Ardour](https://ardour.org/) - hard disk recorder and digital audio workstation
 * [QTractor](http://qtractor.sourceforge.net/) - an Audio/MIDI multi-track sequencer application written in C++ with the Qt framework
+* [Seq66](https://github.com/ahlstromcj/seq66) - a MIDI looper with a grid style interface, a Qt reboot of sequencer64/seq24
 * [jack_mixer](https://github.com/jack-mixer/jack_mixer) - GTK+ JACK audio mixer app with look similar to its hardware counterpart.
 * [QMidiArp](http://qmidiarp.sourceforge.net/) - advanced MIDI arpeggiator, programmable step sequencer and LFO for Linux
 * [Patroneo](https://www.laborejo.org/patroneo) - Easy Pattern Sequencer
