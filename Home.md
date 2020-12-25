@@ -28,7 +28,6 @@ The following applications support the NSM protocol in their current releases:
 * [QTractor](http://qtractor.sourceforge.net/) - an Audio/MIDI multi-track sequencer application written in C++ with the Qt framework
 * [Seq66](https://github.com/ahlstromcj/seq66) - a MIDI looper with a grid style interface, a Qt reboot of sequencer64/seq24
 * [jack_mixer](https://github.com/jack-mixer/jack_mixer) - GTK+ JACK audio mixer app with look similar to its hardware counterpart.
-* [QMidiArp](http://qmidiarp.sourceforge.net/) - advanced MIDI arpeggiator, programmable step sequencer and LFO for Linux
 * [Patroneo](https://www.laborejo.org/patroneo) - Easy Pattern Sequencer
 * [Fluajho](https://www.laborejo.org/fluajho) - SF2 Sample Player
 * [Vico](https://www.laborejo.org/vico) -  minimalistic Midi sequencer that is intended to be used in parallel with other software.
@@ -47,10 +46,11 @@ The following applications support the NSM protocol in their current releases:
 * [MFP](https://github.com/bgribble/mfp) - Music For Programmers, a graphical patching language 
 * [Mamba](https://github.com/brummer10/Mamba/) - Virtual Midi keyboard for Jack Audio Connection Kit
 * [Guitarix](https://github.com/brummer10/guitarix) - A virtual guitar amplifier
+* [Alsa Modular Synth (ams)](http://alsamodular.sourceforge.net/) is a realtime modular synthesizer and effect processor.
+  * [QMidiArp](http://qmidiarp.sourceforge.net/) - advanced MIDI arpeggiator, programmable step sequencer and LFO for Linux
 
 # Related
 * [Sonoj 2019: JACK/NSM Applications in Carla and Carla as Wine plugin](https://www.youtube.com/watch?v=R-NjEVfnwkM) - video of falkTX talk
-
 
 # Real-World and Example Sessions
 * https://github.com/diegodorado/nsm-sessions
