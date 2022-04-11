@@ -48,7 +48,7 @@ The following applications support the NSM protocol in their current releases:
 * [Guitarix](https://github.com/brummer10/guitarix) - A virtual guitar amplifier
 * [Alsa Modular Synth (ams)](http://alsamodular.sourceforge.net/) is a realtime modular synthesizer and effect processor.
   * [QMidiArp](http://qmidiarp.sourceforge.net/) - advanced MIDI arpeggiator, programmable step sequencer and LFO for Linux
-
+* [Tap192](https://github.com/PlagiatBros/tap192) - is a midi-controlled virtual sampler based on tapeutape.
 # Related
 * [Sonoj 2019: JACK/NSM Applications in Carla and Carla as Wine plugin](https://www.youtube.com/watch?v=R-NjEVfnwkM) - video of falkTX talk
 
