@@ -28,9 +28,10 @@ The following applications support the NSM protocol in their current releases:
 * [QTractor](http://qtractor.sourceforge.net/) - an Audio/MIDI multi-track sequencer application written in C++ with the Qt framework
 * [Seq66](https://github.com/ahlstromcj/seq66) - a MIDI looper with a grid style interface, a Qt reboot of sequencer64/seq24
 * [jack_mixer](https://github.com/jack-mixer/jack_mixer) - GTK+ JACK audio mixer app with look similar to its hardware counterpart.
+* [Laborejo](https://www.laborejo.org/laborejo/) - MIDI sequencer based on classical music notation.
 * [Patroneo](https://www.laborejo.org/patroneo) - Easy Pattern Sequencer
 * [Fluajho](https://www.laborejo.org/fluajho) - SF2 Sample Player
-* [Vico](https://www.laborejo.org/vico) -  minimalistic Midi sequencer that is intended to be used in parallel with other software.
+* [Tembro](https://laborejo.org/tembro/) - All-In-One Instrument 
 * [ZynAddSubFX](http://zynaddsubfx.sf.net/) - Fully featured synthesizer capable of making a countless number of instruments.
 * [amsynth](http://amsynth.github.io/) - Analog Modelling Synthesizer, easy-to-use with classic subtractive topology.
 * [SynthV1](http://synthv1.sourceforge.net/synthv1-index.html) - An old-school polyphonic synthesizer.
